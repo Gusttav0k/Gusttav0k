@@ -63,19 +63,15 @@
 
 <table width="100%">
   <tr>
-    <td width="124" valign="middle"><strong>Front-end</strong></td>
-    <td valign="middle"><code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Vite</code></td>
-  </tr>
-  <tr>
-    <td width="124" valign="middle"><strong>UI e animações</strong></td>
-    <td valign="middle"><code>Tailwind CSS</code> <code>GSAP</code> <code>Framer Motion</code> <code>Three.js</code></td>
+    <td width="124" valign="middle"><strong>Front-end e UI</strong></td>
+    <td width="100%" valign="middle"><code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Vite</code> <code>Tailwind CSS</code> <code>GSAP</code> <code>Framer Motion</code> <code>Three.js</code></td>
   </tr>
   <tr>
     <td width="124" valign="middle"><strong>Mobile e jogos</strong></td>
     <td valign="middle"><code>Kotlin</code> <code>Jetpack Compose</code> <code>Unity</code> <code>C#</code></td>
   </tr>
   <tr>
-    <td width="124" valign="middle"><strong>Outras ferramentas</strong></td>
+    <td width="124" valign="middle"><strong>Ferramentas</strong></td>
     <td valign="middle"><code>Python</code> <code>Git</code> <code>GitHub</code></td>
   </tr>
 </table>
