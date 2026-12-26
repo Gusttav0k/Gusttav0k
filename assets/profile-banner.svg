@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title desc">
+  <title id="title">Marcos Gusttavo — Engenheiro da Computação e Desenvolvedor Front-end</title>
+  <desc id="desc">Banner azul profundo com uma composição geométrica de interface e um cursor animado de forma discreta.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#07111F"/>
+      <stop offset=".58" stop-color="#0B1E37"/>
+      <stop offset="1" stop-color="#0B315A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".79" cy=".44" r=".55">
+      <stop stop-color="#2362A0" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#2362A0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#183B61"/>
+      <stop offset="1" stop-color="#0B172B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A9E1FF"/>
+      <stop offset="1" stop-color="#4F9EFF"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#7BBEFF" stroke-opacity=".09"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1080" height="300" rx="22"/></clipPath>
+    <style>
+      .cursor { animation: drift 6s ease-in-out infinite; }
+      .signal { animation: breathe 4s ease-in-out infinite; }
+      @keyframes drift { 0%,100% { transform: translate(0,0); } 50% { transform: translate(8px,-6px); } }
+      @keyframes breathe { 0%,100% { opacity: .8; } 50% { opacity: .32; } }
+      @media (prefers-reduced-motion: reduce) { .cursor, .signal { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1080" height="300" fill="url(#bg)"/>
+    <rect width="1080" height="300" fill="url(#glow)"/>
+    <rect x="656" width="424" height="300" fill="url(#grid)"/>
+    <path d="M574 300 885 0M625 300 936 0M676 300 987 0" stroke="#72B7F7" stroke-opacity=".11"/>
+    <circle cx="882" cy="150" r="138" fill="none" stroke="#88CAFF" stroke-opacity=".15"/>
+    <circle cx="882" cy="150" r="114" fill="none" stroke="#88CAFF" stroke-opacity=".13" stroke-dasharray="4 9"/>
+    <rect x="684" y="49" width="302" height="208" rx="22" fill="#061022" fill-opacity=".6" transform="rotate(-4 835 153)" stroke="#5E9DD7" stroke-opacity=".2"/>
+    <rect x="717" y="44" width="304" height="208" rx="18" fill="url(#panel)" stroke="#5F98CA" stroke-opacity=".65"/>
+    <path d="M717 84H1021" stroke="#72B8F2" stroke-opacity=".25"/>
+    <circle cx="737" cy="64" r="4" fill="#9BD6FF"/>
+    <circle cx="752" cy="64" r="4" fill="#5C91C3"/>
+    <circle cx="767" cy="64" r="4" fill="#3B6289"/>
+    <rect x="874" y="60" width="123" height="8" rx="4" fill="#6688AE" opacity=".32"/>
+    <rect x="736" y="99" width="181" height="133" rx="10" fill="#091A30" stroke="#467CA8" stroke-opacity=".55"/>
+    <path d="M754 172h145M826 117v96" stroke="#6A9EC9" stroke-opacity=".2" stroke-dasharray="4 6"/>
+    <rect x="779" y="127" width="95" height="78" rx="8" fill="#102B49" stroke="#7ABEFF" stroke-opacity=".7"/>
+    <path d="M795 183v-34l13 16 13-16v34M851 149h-13l-8 8v18l8 8h13v-16h-10" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#9DD8FF">
+      <rect x="776" y="124" width="6" height="6" rx="1"/><rect x="871" y="124" width="6" height="6" rx="1"/>
+      <rect x="776" y="202" width="6" height="6" rx="1"/><rect x="871" y="202" width="6" height="6" rx="1"/>
+    </g>
+    <rect x="929" y="99" width="73" height="133" rx="10" fill="#10253F" stroke="#467CA8" stroke-opacity=".48"/>
+    <rect x="942" y="112" width="46" height="6" rx="3" fill="#7DC3FA" opacity=".9"/>
+    <rect x="942" y="126" width="34" height="5" rx="2.5" fill="#7295B6" opacity=".6"/>
+    <path d="M941 144h49" stroke="#41627E"/>
+    <rect x="942" y="155" width="18" height="18" rx="4" fill="#63B3FF"/>
+    <rect x="968" y="155" width="18" height="18" rx="4" fill="#2D6DA5"/>
+    <rect x="942" y="183" width="18" height="18" rx="4" fill="#A3DFFF"/>
+    <rect x="968" y="183" width="18" height="18" rx="4" fill="#193D63" stroke="#638AB4" stroke-opacity=".7"/>
+    <rect x="942" y="214" width="44" height="5" rx="2.5" fill="#668DB2" opacity=".55"/>
+    <g class="cursor">
+      <path d="M865 185l6 35 8-12 15-4z" fill="#E0F5FF" stroke="#0D355C" stroke-width="2" stroke-linejoin="round"/>
+      <circle class="signal" cx="865" cy="185" r="13" fill="none" stroke="#A4E4FF" stroke-width="1.5"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="53" y="53" width="27" height="3" rx="1.5" fill="#81C9FF"/>
+      <text x="92" y="60" fill="#A9D8FF" font-family="monospace" font-size="15" font-weight="600" letter-spacing="2.1">GUSTTAV0K</text>
+      <text x="50" y="131" fill="#F1F7FF" font-size="61" font-weight="700" letter-spacing="-2.6">Marcos Gusttavo</text>
+      <text x="54" y="181" fill="#B6D9F6" font-size="28" font-weight="600">Engenheiro da Computação</text>
+      <text x="54" y="218" fill="#E0EDF9" font-size="24">Front-end <tspan fill="#65B5F9">·</tspan> UI/UX <tspan fill="#65B5F9">·</tspan> Produtos digitais</text>
+      <path d="M54 250H610" stroke="#42688C" stroke-opacity=".65"/>
+      <circle cx="59" cy="268" r="4" fill="#80C8FF"/>
+      <text x="72" y="273" fill="#A2BCD2" font-size="15">Manaus, Amazonas <tspan fill="#65B5F9">·</tspan> Brasil</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1079" height="299" rx="21.5" fill="none" stroke="#5791C1" stroke-opacity=".48"/>
+</svg>

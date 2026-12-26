@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 360 210" role="img" aria-labelledby="title desc">
+  <title id="title">Music Agenda Platform</title>
+  <desc id="desc">Ilustração conceitual de uma agenda de apresentações com calendário e localização.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081424"/><stop offset="1" stop-color="#134066"/></linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#9DCCFF" stroke-opacity=".08"/></pattern>
+    <clipPath id="clip"><rect width="360" height="210" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="360" height="210" fill="url(#bg)"/>
+    <rect width="360" height="210" fill="url(#grid)"/>
+    
+    <circle cx="273" cy="33" r="96" fill="#388CDC" opacity=".12"/>
+    <rect x="37" y="28" width="286" height="154" rx="13" fill="#0B192D" stroke="#4E83B2"/>
+    <path d="M37 55h286" stroke="#416C92"/>
+    <circle cx="51" cy="42" r="3" fill="#94D3FF"/><circle cx="63" cy="42" r="3" fill="#4B7EA9"/><circle cx="75" cy="42" r="3" fill="#4B7EA9"/>
+    <rect x="54" y="69" width="150" height="98" rx="7" fill="#142F4D"/>
+    <rect x="65" y="79" width="64" height="6" rx="3" fill="#95CFEE"/>
+    <g fill="#30577B">
+      <rect x="65" y="94" width="34" height="20" rx="4"/><rect x="107" y="94" width="34" height="20" rx="4"/><rect x="149" y="94" width="34" height="20" rx="4"/>
+      <rect x="65" y="121" width="34" height="20" rx="4"/><rect x="107" y="121" width="34" height="20" rx="4"/><rect x="149" y="121" width="34" height="20" rx="4"/>
+      <rect x="65" y="147" width="34" height="11" rx="4"/><rect x="107" y="147" width="34" height="11" rx="4"/>
+    </g>
+    <rect x="107" y="94" width="34" height="20" rx="4" fill="#83D5FF"/>
+    <rect x="149" y="121" width="34" height="20" rx="4" fill="#4C9CE8"/>
+    <rect x="216" y="69" width="90" height="98" rx="7" fill="#123B59" stroke="#437EA2"/>
+    <path d="M220 88l82 47M218 136l87-34M252 71l-8 95M285 70l-10 97" stroke="#579ABD" stroke-opacity=".62" stroke-width="4"/>
+    <path d="M261 90c-11 0-19 8-19 18 0 14 19 32 19 32s19-18 19-32c0-10-8-18-19-18z" fill="#A0DCFF" stroke="#10273B" stroke-width="2"/>
+    <circle cx="261" cy="108" r="6" fill="#123B59"/>
+    <rect x="231" y="151" width="61" height="5" rx="2.5" fill="#85BBDB"/>
+
+  </g>
+  <rect x=".5" y=".5" width="359" height="209" rx="13.5" fill="none" stroke="#7BA8DC" stroke-opacity=".42"/>
+</svg>
