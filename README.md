@@ -10,15 +10,15 @@ Sou desenvolvedor Front-end e engenheiro da computação de Manaus, Brasil 🇧�
 - ❤️ Adoro TypeScript, UI/UX, animações e experiências interativas
 - 💬 Fale comigo [aqui](mailto:marcosgusttavo2@gmail.com)
 
-<p><img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,threejs" height="30" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Three.js"/></p>
+<p><img src="assets/profile-tech.svg" width="390" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Three.js"/></p>
 
-<p><a href="https://github.com/Gusttav0k"><img height="150" src="https://github-readme-stats.vercel.app/api?username=Gusttav0k&amp;show_icons=true&amp;theme=transparent&amp;title_color=f06292&amp;icon_color=8b70d6" alt="Estatísticas do GitHub"/></a> <a href="https://github.com/Gusttav0k?tab=repositories"><img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gusttav0k&amp;layout=compact&amp;theme=transparent&amp;title_color=f06292" alt="Linguagens mais utilizadas"/></a></p>
+<p><a href="https://github.com/Gusttav0k"><img width="390" src="assets/profile-stats.svg" alt="4 repositórios públicos, 0 estrelas nos repositórios próprios e 3 projetos em destaque"/></a> <a href="https://github.com/Gusttav0k?tab=repositories"><img width="390" src="assets/profile-languages.svg" alt="Linguagem principal de três repositórios públicos de código: TypeScript, HTML e C#"/></a></p>
 
 **Principais repositórios**
 
-<a href="https://github.com/Resets-Dev/Site-Resets"><img width="390" src="https://github-readme-stats.vercel.app/api/pin/?username=Resets-Dev&amp;repo=Site-Resets&amp;theme=transparent&amp;title_color=f06292" alt="Resets Dev — Site institucional"/></a>
-<a href="https://github.com/Resets-Dev/DW-Engenharia"><img width="390" src="https://github-readme-stats.vercel.app/api/pin/?username=Resets-Dev&amp;repo=DW-Engenharia&amp;theme=transparent&amp;title_color=f06292" alt="DW Engenharia"/></a>
-<a href="https://github.com/Gusttav0k/music-agenda-platform"><img width="390" src="https://github-readme-stats.vercel.app/api/pin/?username=Gusttav0k&amp;repo=music-agenda-platform&amp;theme=transparent&amp;title_color=f06292" alt="Music Agenda Platform"/></a>
+<a href="https://github.com/Resets-Dev/Site-Resets"><img width="390" src="assets/card-resets.svg" alt="Resets Dev — Site institucional"/></a>
+<a href="https://github.com/Resets-Dev/DW-Engenharia"><img width="390" src="assets/card-dw.svg" alt="DW Engenharia"/></a>
+<a href="https://github.com/Gusttav0k/music-agenda-platform"><img width="390" src="assets/card-music.svg" alt="Music Agenda Platform"/></a>
 
 [Resets Dev](https://github.com/Resets-Dev) · [DW Engenharia](https://github.com/Resets-Dev/DW-Engenharia) · [Music Agenda Platform](https://github.com/Gusttav0k/music-agenda-platform)
 
