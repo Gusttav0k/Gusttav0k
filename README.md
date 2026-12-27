@@ -1,8 +1,6 @@
 <!-- Visual inspiration: https://github.com/anuraghazra; original personalized content. -->
 <p align="center"><img src="assets/hello.svg" width="800" alt="Hello! I'm Gusttavo — I build digital experiences :)"/></p>
 
-<img align="right" width="85" src="https://avatars.githubusercontent.com/u/208205454?v=4" alt="Marcos Gusttavo"/>
-
 Sou desenvolvedor Front-end e engenheiro da computação de Manaus, Brasil 🇧🇷
 
 **Sobre mim**
